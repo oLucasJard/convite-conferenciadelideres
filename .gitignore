@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+.DS_Store
+
+# cópia usada pelo site está em public/bencaos-isadora.mp3
+/*.mp3
